@@ -91,7 +91,7 @@ const App = () => {
   };
 
   return (
-    <div className="max-w-xl mx-auto border-4 border-red-400 min-h-screen flex justify-between">
+    <div className="max-w-xl mx-auto min-h-screen flex justify-between">
       {/* For player 1 */}
       <div>
         <h1 className="text-2xl font-bold text-sky-600">
